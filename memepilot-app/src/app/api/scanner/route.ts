@@ -1,3 +1,5 @@
+void scan().catch((error) => console.error("[Scanner] startup error:", error));
+
 import type { Opportunity } from "@/lib/state";
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
