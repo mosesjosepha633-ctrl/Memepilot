@@ -207,7 +207,7 @@ async function updateOpenPositions() {
 async function scan() {
   const profiles = await discoverTokens();
   const now = Date.now();
-  const results: Opportunity[] = [];
+  const results = [];
 
   for (const profile of profiles) {
     try {
@@ -324,7 +324,7 @@ async function scan() {
     return b.score - a.score;
   });
 
-  state.opportunities = results.slice(0, 30);
+  state.opportunities = results.slice(0, 30) as any;
   state.lastScan = now;
 
   // Refresh every existing position from DexScreener
