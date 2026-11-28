@@ -1,0 +1,3 @@
+{
+  "/api/trading/take-profit/route": "app/api/trading/take-profit/route.js"
+}
